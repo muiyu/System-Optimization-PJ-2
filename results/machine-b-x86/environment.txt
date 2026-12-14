@@ -1,0 +1,20 @@
+date: 2026-12-13 09:25:15 UTC
+kernel: Linux 3.10.0-957.el7.x86_64 x86_64
+os: Ubuntu 22.04.5 LTS
+cpu: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz
+logical_cpus: 64
+Thread(s) per core: 2
+Core(s) per socket: 16
+Socket(s): 2
+L1d cache: 1.5 MiB (32 instances)
+L2 cache: 40 MiB (32 instances)
+L3 cache: 48 MiB (2 instances)
+mem: 125.4 GiB
+gcc: gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+make: GNU Make 4.3
+python3: Python 3.10.12
+matplotlib: 3.10.9
+valgrind: valgrind-3.18.1 (project-local .deps/)
+python_env: uv venv (project-local .venv/)
+loadavg_at_start: 36.40 37.82 38.96
+params: SIZE=4096 REPS=5 CACHE_SIZE=1024 MAX_THREADS=64 TOL=1e-3

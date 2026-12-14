@@ -1,0 +1,8 @@
+src/conv.c:97:27: optimized: loop vectorized using 32 byte vectors
+src/conv.c:97:27: optimized:  loop versioned for vectorization because of possible aliasing
+src/conv.c:97:27: optimized: loop vectorized using 16 byte vectors
+src/conv.c:132:31: optimized: loop vectorized using 32 byte vectors
+src/conv.c:132:31: optimized: loop vectorized using 16 byte vectors
+src/conv.c:48:23: optimized: loop vectorized using 16 byte vectors
+src/conv.c:48:43: optimized: basic block part vectorized using 32 byte vectors
+src/conv.c:50:59: optimized: basic block part vectorized using 32 byte vectors

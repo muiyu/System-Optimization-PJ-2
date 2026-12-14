@@ -1,0 +1,17 @@
+tool,label,size,event,value
+cachegrind,v0_naive2d_O0,1024,I_refs,8846167732
+cachegrind,v0_naive2d_O0,1024,D_refs,3951818394
+cachegrind,v0_naive2d_O0,1024,D1_misses,2083993
+cachegrind,v0_naive2d_O0,1024,LLd_misses,264161
+cachegrind,v1_sepcol_O0,1024,I_refs,1257173680
+cachegrind,v1_sepcol_O0,1024,D_refs,584897805
+cachegrind,v1_sepcol_O0,1024,D1_misses,4720760
+cachegrind,v1_sepcol_O0,1024,LLd_misses,519129
+cachegrind,v2_seprow_O0,1024,I_refs,882586303
+cachegrind,v2_seprow_O0,1024,D_refs,455240965
+cachegrind,v2_seprow_O0,1024,D1_misses,837512
+cachegrind,v2_seprow_O0,1024,LLd_misses,519214
+cachegrind,v3_seprow_O2,1024,I_refs,264879795
+cachegrind,v3_seprow_O2,1024,D_refs,79750880
+cachegrind,v3_seprow_O2,1024,D1_misses,841584
+cachegrind,v3_seprow_O2,1024,LLd_misses,519144
