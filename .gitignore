@@ -1,0 +1,10 @@
+.venv/
+.uv-cache/
+.deps/
+.mplconfig/
+.tmp/
+.xdg/
+bin/
+__pycache__/
+*.pyc
+*.zip
